@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SARATH.M / Graphic Designer &amp; Motion Graphics Artist</title>
+  <meta
+    name="description"
+    content="Portfolio of Sarath.M — Multiskilled Graphic Designer and Motion Graphics Artist from Palakkad, Kerala. Branding, Adobe Creative Cloud, Motion Graphics, Video & Sound Editing, and Web Design."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Kinetic Cursor (Desktop) -->
+  <div class="custom-cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Motion Graphics Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <span class="preloader-logo">SARATH.M</span>
+        <span class="preloader-slash">/</span>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <div class="preloader-meta">
+        <span>MOTION &amp; VISUAL PORTFOLIO</span>
+        <span class="preloader-pct" id="preloaderPct">00%</span>
+      </div>
+    </div>
+    <div class="preloader-wipe"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Sarath.M Home">
+        <span class="brand-monogram">SM</span>
+        <span class="brand-slash">/</span>
+        <span class="brand-full">SARATH.M</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Expertise</a>
+        <a href="#process" class="nav-link">Motion</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-cv-ghost" id="openCvBtn" aria-label="View Full CV">
+          CV
+        </button>
+        <a href="#contact" class="btn-pill-white magnetic">
+          <span>Let's Talk</span>
+          <span class="arrow-diag" aria-hidden="true">↗</span>
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#works" class="mobile-nav-link">Works</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#services" class="mobile-nav-link">Expertise</a>
+      <a href="#process" class="mobile-nav-link">Motion Reel</a>
+      <a href="#credentials" class="mobile-nav-link">Credentials</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <button type="button" class="mobile-nav-cv" id="mobileCvBtn">View Full CV ↗</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (DARK) -->
+    <section class="hero section-dark" id="home">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-left">
+          <div class="eyebrow reveal-item" data-delay="0">
+            <span class="eyebrow-line"></span>
+            <span>PORTFOLIO &bull; PALAKKAD, KERALA</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Graphic Designer &amp;</span></span>
+            <span class="line-mask"><span class="line-inner"><em class="hero-serif-accent">Motion Graphics</em></span></span>
+            <span class="line-mask">
+              <span class="line-inner">Artist <span class="accent-slash kinetic-slash">/</span></span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle reveal-item" data-delay="220">
+            Multiskilled Graphic Designer with strong creative visualization, motion graphics
+            expertise, and hands-on mastery across Adobe Photoshop, Illustrator, InDesign,
+            After Effects, Premiere Pro, Audition &amp; modern web design.
+          </p>
+
+          <div class="hero-ctas reveal-item" data-delay="320">
+            <a href="#works" class="btn-primary magnetic">
+              <span>View My Works</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn-outline-dark magnetic" id="heroShowreelBtn">
+              <span class="play-circle" aria-hidden="true">▶</span>
+              <span>Watch Showreel</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-art-frame" id="heroParallax">
+            <div class="hero-slash-beam" aria-hidden="true"></div>
+            <img
+              src="assets/hero-designer.jpg"
+              alt="Graphic Designer and Motion Graphics Studio Workspace"
+              class="hero-sculpture-img"
+            />
+            <div class="hero-frame-hud" aria-hidden="true">
+              <span class="hud-rec"><i class="rec-dot"></i>REC // 60FPS</span>
+              <span class="hud-tc" id="heroTimecode">00:01:42:00</span>
+              <span>AE / PR / PS / AI</span>
+            </div>
+            <div class="vf-corners" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="hero-vertical-tags" aria-hidden="true">
+            <span>DESIGN</span>
+            <span>MOTION</span>
+            <span>BRAND</span>
+            <span>SOUND</span>
+            <span>WEB</span>
+          </div>
+
+          <button type="button" class="hero-reel-pill magnetic" id="heroReelPill">
+            <span class="reel-play-icon" aria-hidden="true">▶</span>
+            <span class="reel-text">
+              <strong>Motion Showreel</strong>
+              <small id="heroReelDuration">01:42 &bull; Interactive</small>
+            </span>
+            <span class="reel-eq" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </span>
+            <span class="accent-slash">/</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Bottom Stats Row & Kinetic Scroll Focal Point -->
+      <div class="container hero-bottom">
+        <div class="hero-stats">
+          <div class="stat-item reveal-item" data-delay="400">
+            <span class="stat-badge-dot" aria-hidden="true"></span>
+            <div class="stat-num"><span class="count-up" data-target="6">6</span><span class="accent-slash">+</span></div>
+            <div class="stat-label">Adobe Creative Tools<br /><small>Ps &bull; Ai &bull; Id &bull; Pr &bull; Ae &bull; Au</small></div>
+          </div>
+
+          <div class="stat-item reveal-item" data-delay="480">
+            <span class="stat-badge-dot" aria-hidden="true"></span>
+            <div class="stat-num"><span class="count-up" data-target="5">5</span></div>
+            <div class="stat-label">Certified Diplomas<br /><small>Media, IT &amp; Business</small></div>
+          </div>
+
+          <div class="stat-item reveal-item" data-delay="560">
+            <span class="stat-badge-dot" aria-hidden="true"></span>
+            <div class="stat-num"><span class="count-up" data-target="10">10</span><span class="accent-slash">+</span></div>
+            <div class="stat-label">Core Technical Skills<br /><small>Design, Motion &amp; Web</small></div>
+          </div>
+        </div>
+
+        <a href="#works" class="scroll-indicator magnetic" aria-label="Scroll to Featured Projects">
+          <span class="scroll-orbit" aria-hidden="true">
+            <svg viewBox="0 0 80 80" class="orbit-svg">
+              <defs>
+                <path id="scrollCirclePath" d="M 40, 40 m -30, 0 a 30,30 0 1,1 60,0 a 30,30 0 1,1 -60,0" />
+              </defs>
+              <text class="orbit-text">
+                <textPath href="#scrollCirclePath" startOffset="0%">
+                  SCROLL DOWN &bull; EXPLORE WORKS &bull;
+                </textPath>
+              </text>
+            </svg>
+            <span class="scroll-core">
+              <span class="mouse-pill"><span class="mouse-dot"></span></span>
+            </span>
+          </span>
+          <span class="scroll-meta">
+            <span class="scroll-kicker">NEXT SECTION</span>
+            <span class="scroll-text">Featured Works <span class="scroll-chevrons" aria-hidden="true">↓</span></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- KINETIC MOTION MARQUEE -->
+    <div class="motion-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>GRAPHIC DESIGNING</span><i class="m-slash">/</i>
+        <span>MOTION GRAPHICS</span><i class="m-slash">/</i>
+        <span>BRANDING &amp; ADVERTISING</span><i class="m-slash">/</i>
+        <span>VIDEO &amp; MULTICAMERA EDITING</span><i class="m-slash">/</i>
+        <span>SOUND DESIGN</span><i class="m-slash">/</i>
+        <span>ILLUSTRATIONS &amp; ART</span><i class="m-slash">/</i>
+        <span>HTML &bull; CSS &bull; JS &bull; BOOTSTRAP</span><i class="m-slash">/</i>
+        <span>AFTER EFFECTS &amp; PREMIERE PRO</span><i class="m-slash">/</i>
+        <!-- Duplicate for seamless loop -->
+        <span>GRAPHIC DESIGNING</span><i class="m-slash">/</i>
+        <span>MOTION GRAPHICS</span><i class="m-slash">/</i>
+        <span>BRANDING &amp; ADVERTISING</span><i class="m-slash">/</i>
+        <span>VIDEO &amp; MULTICAMERA EDITING</span><i class="m-slash">/</i>
+        <span>SOUND DESIGN</span><i class="m-slash">/</i>
+        <span>ILLUSTRATIONS &amp; ART</span><i class="m-slash">/</i>
+        <span>HTML &bull; CSS &bull; JS &bull; BOOTSTRAP</span><i class="m-slash">/</i>
+        <span>AFTER EFFECTS &amp; PREMIERE PRO</span><i class="m-slash">/</i>
+      </div>
+    </div>
+
+    <!-- 2. FEATURED PROJECTS / SELECTED WORKS (LIGHT) -->
+    <section class="works section-light" id="works">
+      <div class="container">
+        <div class="section-header-split reveal-item">
+          <div class="header-left">
+            <div class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              <span>SELECTED DISCIPLINES &amp; WORKS</span>
+            </div>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <p class="section-desc">
+            A curated showcase across branding, illustration, interactive web design, and
+            motion graphics — where creative visualization meets movement.
+          </p>
+
+          <a
+            href="https://fox-r3fl1l.my.canva.site/creative-designer"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-underline"
+          >
+            <span>View Portfolio</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1 -->
+          <article class="project-card reveal-item tilt-card" data-delay="60" data-project="branding">
+            <div class="project-thumb">
+              <img src="assets/work-branding.jpg" alt="Branding and Packaging Visual System" />
+              <div class="vf-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="project-motion-overlay">
+                <span class="motion-tag">BRAND SYSTEM // PS + AI + ID</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-cat">BRANDING &amp; ADVERTISING</div>
+              <div class="project-title-row">
+                <h3>Visual Identity &amp; Packaging</h3>
+                <span class="card-arrow">↗</span>
+              </div>
+              <p class="project-sub">Brand Identity, Print Layout, Key Visuals</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card reveal-item tilt-card" data-delay="140" data-project="poster">
+            <div class="project-thumb" id="posterCardThumb">
+              <img
+                id="posterCardImg"
+                src="assets/work-poster-calypso.jpg"
+                alt="Calypso Branding Digital Boost Campaign Poster"
+              />
+              <div class="vf-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="project-motion-overlay">
+                <span class="motion-tag" id="posterCardBadge">POSTER 01 // CALYPSO 1:1</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-cat">ILLUSTRATIONS &amp; ART</div>
+              <div class="project-title-row">
+                <h3>Campaign &amp; Poster Series</h3>
+                <span class="card-arrow">↗</span>
+              </div>
+              <p class="project-sub" id="posterCardSub">Calypso Branding &bull; 1:1 Campaign Poster</p>
+              <div class="poster-series-tabs" role="tablist" aria-label="Campaign Poster Series">
+                <button type="button" class="poster-tab-btn active" role="tab" aria-selected="true" data-poster-id="calypso">
+                  <span>01</span> Calypso
+                </button>
+                <button type="button" class="poster-tab-btn" role="tab" aria-selected="false" data-poster-id="hearkerala">
+                  <span>02</span> Hear Kerala
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card reveal-item tilt-card" data-delay="220" data-project="web">
+            <div class="project-thumb">
+              <img src="assets/work-web.jpg" alt="Mínima Interactive Web and Mobile UI Design" style="object-position: center 40%;" />
+              <div class="vf-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="project-motion-overlay">
+                <span class="motion-tag">WEB UI // HTML + CSS + JS</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-cat">WEB &amp; DIGITAL DESIGN</div>
+              <div class="project-title-row">
+                <h3>Interactive Web Interfaces</h3>
+                <span class="card-arrow">↗</span>
+              </div>
+              <p class="project-sub">HTML, CSS, JavaScript, jQuery, Bootstrap</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="project-card reveal-item tilt-card" data-delay="300" data-project="motion">
+            <div class="project-thumb">
+              <img src="assets/work-motion.jpg" alt="3D and Motion Graphics Showreel" />
+              <div class="vf-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <button
+                type="button"
+                class="project-play-badge"
+                aria-label="Play Motion Graphics Reel"
+              >
+                ▶
+              </button>
+              <div class="project-motion-overlay">
+                <span class="motion-tag">MOTION // AE + PR + AU</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div class="project-cat">MOTION GRAPHICS</div>
+              <div class="project-title-row">
+                <h3>Motion &amp; Video Reel</h3>
+                <span class="card-arrow">↗</span>
+              </div>
+              <p class="project-sub">After Effects, Color Grading, Sound Design</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME SECTION (LIGHT) -->
+    <section class="about section-light" id="about">
+      <div class="container about-grid">
+        <!-- Left Portrait with Signature Crimson Block -->
+        <div class="about-media reveal-item">
+          <div class="crimson-slab" id="crimsonSlab" aria-hidden="true"></div>
+          <div class="about-photo-wrap">
+            <img
+              src="assets/sarath-portrait.jpg"
+              alt="Sarath.M — Graphic Designer and Motion Graphics Artist"
+              class="about-photo"
+            />
+            <div class="vf-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="about-photo-badge">
+              <span>SARATH.M</span>
+              <small>Olassery, Kodumbu &bull; Palakkad</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Bio -->
+        <div class="about-body reveal-item" data-delay="120">
+          <div class="eyebrow eyebrow-light">
+            <span class="eyebrow-line"></span>
+            <span>ABOUT ME</span>
+          </div>
+          <h2 class="section-title about-title">
+            A Multiskilled Designer Who Brings Ideas to Life in Motion
+          </h2>
+          <p class="about-text">
+            I'm <strong>Sarath.M</strong>, a multiskilled Graphic Designer and Motion Graphics
+            Artist based in Olassery, Kodumbu (Palakkad, Kerala), with strong creative
+            visualization and hands-on expertise across Adobe Photoshop, Illustrator, InDesign,
+            After Effects, Premiere Pro, and Audition.
+          </p>
+          <p class="about-text secondary">
+            Combining visual design, branding, multicamera video editing, color correction,
+            sound design, and front-end web technologies (HTML, CSS, JavaScript, jQuery,
+            Bootstrap), I craft digital content that communicates clearly and stays memorable.
+          </p>
+
+          <div class="about-metrics">
+            <div class="about-metric">
+              <strong>6</strong>
+              <span>Adobe Creative Apps</span>
+            </div>
+            <div class="about-metric">
+              <strong>5</strong>
+              <span>Technical Diplomas</span>
+            </div>
+            <div class="about-metric">
+              <strong>3</strong>
+              <span>Languages (EN/ML/TA)</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn-dark magnetic" id="aboutCvBtn">
+              <span>View Full CV</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <a
+              href="https://fox-r3fl1l.my.canva.site/creative-designer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link-underline"
+            >
+              <span>Creative Portfolio</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Core Skills Column (Obsidian Interactive Skill Deck) -->
+        <aside class="about-skills reveal-item" data-delay="220">
+          <div class="skills-deck-head">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span>CORE TECHNICAL SKILLS</span>
+            </div>
+            <span class="skills-count-pill">10 SPECIALTIES</span>
+          </div>
+
+          <div class="skills-filter-row" role="group" aria-label="Filter Core Technical Skills">
+            <button type="button" class="skill-filter-btn active" data-skill-filter="all">All</button>
+            <button type="button" class="skill-filter-btn" data-skill-filter="design">Design</button>
+            <button type="button" class="skill-filter-btn" data-skill-filter="motion">Motion &amp; Audio</button>
+            <button type="button" class="skill-filter-btn" data-skill-filter="web">Web</button>
+          </div>
+
+          <ul class="skills-list" id="coreSkillsList">
+            <li class="skill-chip" data-cat="design">
+              <span class="skill-idx">01</span>
+              <span class="skill-name">Graphic Designing</span>
+              <span class="skill-tag">DESIGN</span>
+            </li>
+            <li class="skill-chip" data-cat="design">
+              <span class="skill-idx">02</span>
+              <span class="skill-name">Branding &amp; Advertising</span>
+              <span class="skill-tag">BRAND</span>
+            </li>
+            <li class="skill-chip" data-cat="motion">
+              <span class="skill-idx">03</span>
+              <span class="skill-name">Video Editing &amp; Motion Graphics</span>
+              <span class="skill-tag">MOTION</span>
+            </li>
+            <li class="skill-chip" data-cat="motion">
+              <span class="skill-idx">04</span>
+              <span class="skill-name">Sound Editing &amp; Sound Design</span>
+              <span class="skill-tag">AUDIO</span>
+            </li>
+            <li class="skill-chip" data-cat="design">
+              <span class="skill-idx">05</span>
+              <span class="skill-name">Illustrations &amp; Art Creation</span>
+              <span class="skill-tag">ART</span>
+            </li>
+            <li class="skill-chip" data-cat="motion">
+              <span class="skill-idx">06</span>
+              <span class="skill-name">Color Correction &amp; Multicamera Editing</span>
+              <span class="skill-tag">COLOR</span>
+            </li>
+            <li class="skill-chip" data-cat="web">
+              <span class="skill-idx">07</span>
+              <span class="skill-name">HTML, CSS, JavaScript, jQuery, Bootstrap</span>
+              <span class="skill-tag">WEB</span>
+            </li>
+            <li class="skill-chip" data-cat="design">
+              <span class="skill-idx">08</span>
+              <span class="skill-name">Adobe Photoshop, Illustrator, InDesign</span>
+              <span class="skill-tag">SUITE</span>
+            </li>
+            <li class="skill-chip" data-cat="motion">
+              <span class="skill-idx">09</span>
+              <span class="skill-name">Adobe Premiere &amp; After Effects Expertise</span>
+              <span class="skill-tag">VIDEO</span>
+            </li>
+            <li class="skill-chip" data-cat="motion">
+              <span class="skill-idx">10</span>
+              <span class="skill-name">Motion Graphics Animation for Video Production</span>
+              <span class="skill-tag">REEL</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. WHAT I DO / TECHNICAL EXPERTISE (LIGHT 6-COL GRID) -->
+    <section class="services section-light-alt" id="services">
+      <div class="container">
+        <div class="section-header-split services-header reveal-item">
+          <div>
+            <div class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              <span>CORE TECHNICAL SKILLS</span>
+            </div>
+            <h2 class="section-title">What I Do</h2>
+          </div>
+          <p class="section-desc">
+            End-to-end visual, motion, audio, and front-end solutions — built from Sarath.M's
+            multidisciplinary creative and technical foundation.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-item reveal-item" data-delay="40">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" />
+                <path d="M3 12l9 4.5 9-4.5" />
+                <path d="M3 16.5l9 4.5 9-4.5" />
+              </svg>
+            </div>
+            <h3>Graphic Designing</h3>
+            <p>
+              Print &amp; digital visual design crafted in Adobe Photoshop, Illustrator, and
+              InDesign.
+            </p>
+          </div>
+
+          <div class="service-item reveal-item" data-delay="90">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                <path d="M2 2l7.586 7.586" />
+              </svg>
+            </div>
+            <h3>Branding &amp; Advertising</h3>
+            <p>
+              Cohesive brand systems, advertising creatives, and memorable campaign visual
+              identities.
+            </p>
+          </div>
+
+          <div class="service-item reveal-item" data-delay="140">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="10 8 16 12 10 16 10 8" />
+              </svg>
+            </div>
+            <h3>Motion Graphics</h3>
+            <p>
+              Kinetic typography, After Effects animations, and motion graphics for video
+              production.
+            </p>
+          </div>
+
+          <div class="service-item reveal-item" data-delay="190">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <path d="M7 5v14M17 5v14M2 9h5M2 15h5M17 9h5M17 15h5" />
+              </svg>
+            </div>
+            <h3>Video &amp; Color Editing</h3>
+            <p>
+              Adobe Premiere Pro storytelling, multicamera editing, pacing, and color
+              correction.
+            </p>
+          </div>
+
+          <div class="service-item reveal-item" data-delay="240">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M3 12h2l2-5 3 10 3-14 3 12 2-3h3" />
+              </svg>
+            </div>
+            <h3>Sound Editing &amp; Design</h3>
+            <p>
+              Audio cleanup, spatial mixing, and rhythmic sound design using Adobe Audition.
+            </p>
+          </div>
+
+          <div class="service-item reveal-item" data-delay="290">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="8 7 3 12 8 17" />
+                <polyline points="16 7 21 12 16 17" />
+                <line x1="14" y1="5" x2="10" y2="19" />
+              </svg>
+            </div>
+            <h3>Web Design &amp; Art</h3>
+            <p>
+              Illustrations, art creation, and responsive web pages with HTML, CSS, JS, jQuery &amp;
+              Bootstrap.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MOTION REEL / INTERACTIVE WORKFLOW (DARK) -->
+    <section class="process section-dark" id="process">
+      <div class="container process-grid">
+        <div class="process-intro reveal-item">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>MOTION REEL / PROCESS</span>
+          </div>
+          <h2 class="section-title title-white">
+            From Concept<br />to Motion <span class="accent-slash">/</span>
+          </h2>
+          <p class="process-desc">
+            Watch my motion graphics &amp; post-production showreel — click any stage on the
+            right or scrub the timeline to jump through the production phases.
+          </p>
+          <div class="process-tools-tags">
+            <span>After Effects</span>
+            <span>Premiere Pro</span>
+            <span>Audition</span>
+            <span>Illustrator</span>
+          </div>
+        </div>
+
+        <!-- Motion Graphics Showreel Video Player -->
+        <div class="motion-player-card reveal-item" data-delay="120">
+          <div class="motion-stage">
+            <video
+              id="motionReelVideo"
+              src="assets/motion-reel.mp4"
+              poster="assets/work-motion.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+            ></video>
+
+            <button
+              type="button"
+              class="center-play-btn"
+              id="reelCenterPlay"
+              aria-label="Play or Pause Motion Reel"
+            >
+              <span id="reelCenterIcon">❚❚</span>
+            </button>
+
+            <div class="motion-hud-top">
+              <span class="hud-badge" id="reelStageBadge">SHOWREEL // SARATH.M</span>
+              <span class="hud-fps">HD MOTION REEL</span>
+            </div>
+          </div>
+
+          <div class="player-controls">
+            <button type="button" class="ctrl-btn" id="reelPlayToggle" aria-label="Play or Pause">
+              ❚❚
+            </button>
+            <div class="scrubber-wrap" id="reelScrubber" role="slider" aria-label="Timeline">
+              <div class="scrubber-track">
+                <div class="scrubber-fill" id="reelProgressFill"></div>
+              </div>
+            </div>
+            <span class="player-time" id="reelTimeText">00:00 / 00:00</span>
+            <button
+              type="button"
+              class="ctrl-btn"
+              id="reelMuteToggle"
+              aria-label="Toggle Sound"
+              title="Mute / Unmute"
+            >
+              🔇
+            </button>
+            <button
+              type="button"
+              class="ctrl-btn"
+              id="reelFullscreenBtn"
+              aria-label="Expand Showreel"
+            >
+              ⛶
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Synced Interactive Steps -->
+        <div class="process-steps reveal-item" data-delay="220">
+          <button type="button" class="process-step" data-step="0">
+            <span class="step-num">01</span>
+            <div class="step-content">
+              <h4>Concept &amp; Creative Visualization</h4>
+              <p>Idea, brand goal, and visual art direction.</p>
+            </div>
+          </button>
+
+          <button type="button" class="process-step" data-step="1">
+            <span class="step-num">02</span>
+            <div class="step-content">
+              <h4>Storyboard &amp; Illustrations</h4>
+              <p>Key frames, asset illustration, and motion flow.</p>
+            </div>
+          </button>
+
+          <button type="button" class="process-step active" data-step="2">
+            <span class="step-num">03</span>
+            <div class="step-content">
+              <h4>Design &amp; Animate</h4>
+              <p>After Effects keyframes, kinetic type &amp; visual polish.</p>
+            </div>
+          </button>
+
+          <button type="button" class="process-step" data-step="3">
+            <span class="step-num">04</span>
+            <div class="step-content">
+              <h4>Color, Sound &amp; Final Output</h4>
+              <p>Multicamera edit, color grade &amp; Audition sound design.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CREDENTIALS, EDUCATION & CV DETAILS (LIGHT) -->
+    <section class="credentials section-light" id="credentials">
+      <div class="container">
+        <div class="section-header-split credentials-header reveal-item">
+          <div>
+            <div class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              <span>CREDENTIALS &amp; CV PROFILE</span>
+            </div>
+            <h2 class="section-title">Qualifications &amp; Details</h2>
+          </div>
+
+          <p class="section-desc">
+            Verified academic background, 5 professional diplomas, Adobe &amp; web software
+            mastery, and personal profile directly from Sarath.M's CV.
+          </p>
+
+          <div class="carousel-arrows">
+            <button type="button" class="circle-btn" id="credPrevBtn" aria-label="Previous Tab">
+              ←
+            </button>
+            <button
+              type="button"
+              class="circle-btn active"
+              id="credNextBtn"
+              aria-label="Next Tab"
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Sliding Tab Switcher -->
+        <div class="cred-tabs-bar reveal-item" data-delay="80" role="tablist" aria-label="Qualifications Tabs">
+          <div class="cred-tab-glider" id="credTabGlider" aria-hidden="true"></div>
+          <button type="button" class="cred-tab active" role="tab" aria-selected="true" data-tab="overview">
+            <span class="tab-idx">00</span>
+            <span>All Overview</span>
+          </button>
+          <button type="button" class="cred-tab" role="tab" aria-selected="false" data-tab="certifications">
+            <span class="tab-idx">01</span>
+            <span>Certifications (5)</span>
+          </button>
+          <button type="button" class="cred-tab" role="tab" aria-selected="false" data-tab="education">
+            <span class="tab-idx">02</span>
+            <span>Education &amp; Stack</span>
+          </button>
+          <button type="button" class="cred-tab" role="tab" aria-selected="false" data-tab="profile">
+            <span class="tab-idx">03</span>
+            <span>Personal Profile</span>
+          </button>
+        </div>
+
+        <!-- TAB PANEL 0: ALL OVERVIEW (3-CARD EDITORIAL GRID) -->
+        <div class="cred-panel is-active" id="tab-overview" role="tabpanel">
+          <div class="credentials-grid">
+            <!-- Card 1: Certifications -->
+            <article class="cred-card cred-anim-card" style="--stagger: 0" data-jump-tab="certifications">
+              <div class="cred-card-top-bar" aria-hidden="true"></div>
+              <div>
+                <div class="cred-card-head-row">
+                  <div class="cred-quote-mark">// 01</div>
+                  <span class="cred-pill-tag">5 DIPLOMAS</span>
+                </div>
+                <h3 class="cred-card-heading">Certifications &amp; Diplomas</h3>
+                <ul class="cred-list">
+                  <li>Diploma in Computer Application</li>
+                  <li>Diploma in Indian and Foreign Accounting</li>
+                  <li>Diploma in Media and Advertisement</li>
+                  <li>Diploma in IT Technical Engineering</li>
+                  <li>Diploma in Business Administration</li>
+                </ul>
+              </div>
+              <div class="cred-footer">
+                <div class="cred-avatar">5</div>
+                <div>
+                  <strong>Verified Diplomas</strong>
+                  <span>Click to expand details ↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Education & Software Stack -->
+            <article class="cred-card cred-anim-card" style="--stagger: 1" data-jump-tab="education">
+              <div class="cred-card-top-bar" aria-hidden="true"></div>
+              <div>
+                <div class="cred-card-head-row">
+                  <div class="cred-quote-mark">// 02</div>
+                  <span class="cred-pill-tag">VHSE + TOOLS</span>
+                </div>
+                <h3 class="cred-card-heading">Education &amp; Software Stack</h3>
+                <p class="cred-edu">
+                  <strong>Vocational Higher Secondary Education (Commerce)</strong><br />
+                  <span>Kerala State Board</span>
+                </p>
+                <div class="tool-pills">
+                  <span>Photoshop</span>
+                  <span>Illustrator</span>
+                  <span>InDesign</span>
+                  <span>After Effects</span>
+                  <span>Premiere Pro</span>
+                  <span>Audition</span>
+                  <span>HTML5 &amp; CSS3</span>
+                  <span>JavaScript</span>
+                  <span>jQuery</span>
+                  <span>Bootstrap</span>
+                </div>
+              </div>
+              <div class="cred-footer">
+                <div class="cred-avatar">CC</div>
+                <div>
+                  <strong>Adobe &amp; Web Stack</strong>
+                  <span>Click to view proficiency ↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Personal Profile & Languages -->
+            <article class="cred-card cred-anim-card" style="--stagger: 2" data-jump-tab="profile">
+              <div class="cred-card-top-bar" aria-hidden="true"></div>
+              <div>
+                <div class="cred-card-head-row">
+                  <div class="cred-quote-mark">// 03</div>
+                  <span class="cred-pill-tag">PALAKKAD, IN</span>
+                </div>
+                <h3 class="cred-card-heading">Personal Profile</h3>
+                <dl class="profile-dl">
+                  <div><dt>Father's Name</dt><dd>Mohanan</dd></div>
+                  <div><dt>Date of Birth</dt><dd>27:11:2002</dd></div>
+                  <div><dt>Nationality</dt><dd>Indian</dd></div>
+                  <div><dt>Gender &amp; Religion</dt><dd>Male &bull; Hindu</dd></div>
+                  <div><dt>Marital Status</dt><dd>Single</dd></div>
+                  <div><dt>License</dt><dd>2 Wheeler</dd></div>
+                  <div><dt>Languages Known</dt><dd>English, Malayalam, Tamil</dd></div>
+                  <div><dt>Hobbies</dt><dd>Drawing</dd></div>
+                  <div><dt>Address</dt><dd>Olassery, Kodumbu, 678551</dd></div>
+                </dl>
+              </div>
+              <div class="cred-footer">
+                <img src="assets/sarath-portrait.jpg" alt="Sarath.M" class="cred-avatar-img" />
+                <div>
+                  <strong>Sarath.M</strong>
+                  <span>Click for full dossier ↗</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 1: CERTIFICATIONS SHOWCASE -->
+        <div class="cred-panel" id="tab-certifications" role="tabpanel" hidden>
+          <div class="certs-showcase-grid">
+            <article class="cert-detail-card cred-anim-card" style="--stagger: 0">
+              <div class="cert-card-meta">
+                <span class="cert-num">01</span>
+                <span class="cert-tag">COMPUTING</span>
+              </div>
+              <h3>Diploma in Computer Application</h3>
+              <p>Core computing workflows, productivity suites, digital documentation, and office systems.</p>
+              <span class="cert-verified">● Verified Credential</span>
+            </article>
+
+            <article class="cert-detail-card cred-anim-card" style="--stagger: 1">
+              <div class="cert-card-meta">
+                <span class="cert-num">02</span>
+                <span class="cert-tag">FINANCE</span>
+              </div>
+              <h3>Diploma in Indian &amp; Foreign Accounting</h3>
+              <p>Commercial accounting fundamentals, domestic and international financial recordkeeping.</p>
+              <span class="cert-verified">● Verified Credential</span>
+            </article>
+
+            <article class="cert-detail-card cred-anim-card" style="--stagger: 2">
+              <div class="cert-card-meta">
+                <span class="cert-num">03</span>
+                <span class="cert-tag">CREATIVE</span>
+              </div>
+              <h3>Diploma in Media &amp; Advertisement</h3>
+              <p>Visual communication, advertising campaign design, branding strategy, and media production.</p>
+              <span class="cert-verified">● Verified Credential</span>
+            </article>
+
+            <article class="cert-detail-card cred-anim-card" style="--stagger: 3">
+              <div class="cert-card-meta">
+                <span class="cert-num">04</span>
+                <span class="cert-tag">TECHNOLOGY</span>
+              </div>
+              <h3>Diploma in IT Technical Engineering</h3>
+              <p>Hardware systems, technical troubleshooting, software architecture, and IT infrastructure.</p>
+              <span class="cert-verified">● Verified Credential</span>
+            </article>
+
+            <article class="cert-detail-card cred-anim-card" style="--stagger: 4">
+              <div class="cert-card-meta">
+                <span class="cert-num">05</span>
+                <span class="cert-tag">MANAGEMENT</span>
+              </div>
+              <h3>Diploma in Business Administration</h3>
+              <p>Client operations, organizational management, project coordination, and business workflows.</p>
+              <span class="cert-verified">● Verified Credential</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 2: EDUCATION & SOFTWARE STACK -->
+        <div class="cred-panel" id="tab-education" role="tabpanel" hidden>
+          <div class="edu-stack-grid">
+            <div class="edu-highlight-card cred-anim-card" style="--stagger: 0">
+              <span class="cert-tag">ACADEMIC EDUCATION</span>
+              <h3>Vocational Higher Secondary Education (Commerce)</h3>
+              <p class="edu-board">Kerala State Board</p>
+              <p class="edu-summary">
+                Built a structured foundation in commerce, communication, and analytical thinking,
+                complemented by five specialized diplomas in media, IT, and business.
+              </p>
+              <div class="edu-lang-strip">
+                <span><strong>Languages:</strong> English, Malayalam, Tamil</span>
+                <span><strong>Hobby:</strong> Drawing &amp; Art Creation</span>
+              </div>
+            </div>
+
+            <div class="stack-bars-card cred-anim-card" style="--stagger: 1">
+              <div class="stack-col-head">
+                <h4>Adobe Creative Suite &amp; Production</h4>
+                <span class="cred-pill-tag">6+ TOOLS</span>
+              </div>
+              <div class="skill-meter-list">
+                <div class="skill-meter">
+                  <div class="meter-label"><span>Adobe Photoshop &amp; Illustrator</span><span>95%</span></div>
+                  <div class="meter-track"><div class="meter-fill" style="--level: 95%"></div></div>
+                </div>
+                <div class="skill-meter">
+                  <div class="meter-label"><span>Adobe After Effects (Motion Graphics)</span><span>92%</span></div>
+                  <div class="meter-track"><div class="meter-fill" style="--level: 92%"></div></div>
+                </div>
+                <div class="skill-meter">
+                  <div class="meter-label"><span>Adobe Premiere Pro (Multicamera &amp; Color)</span><span>90%</span></div>
+                  <div class="meter-track"><div class="meter-fill" style="--level: 90%"></div></div>
+                </div>
+                <div class="skill-meter">
+                  <div class="meter-label"><span>Adobe InDesign &amp; Audition (Sound Design)</span><span>86%</span></div>
+                  <div class="meter-track"><div class="meter-fill" style="--level: 86%"></div></div>
+                </div>
+                <div class="skill-meter">
+                  <div class="meter-label"><span>HTML, CSS, JavaScript, jQuery, Bootstrap</span><span>88%</span></div>
+                  <div class="meter-track"><div class="meter-fill" style="--level: 88%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB PANEL 3: PERSONAL PROFILE DOSSIER -->
+        <div class="cred-panel" id="tab-profile" role="tabpanel" hidden>
+          <div class="profile-dossier-card cred-anim-card" style="--stagger: 0">
+            <div class="dossier-left">
+              <div class="dossier-photo-frame">
+                <img src="assets/sarath-portrait.jpg" alt="Sarath.M Studio Portrait" />
+              </div>
+              <div class="dossier-id">
+                <h3>SARATH.M</h3>
+                <p>Graphic Designer | Motion Graphics Artist</p>
+                <span class="cert-verified">● Available for Projects &amp; Full-Time Roles</span>
+              </div>
+            </div>
+
+            <div class="dossier-right">
+              <div class="dossier-grid">
+                <div class="dossier-item"><span>Father's Name</span><strong>Mohanan</strong></div>
+                <div class="dossier-item"><span>Date of Birth</span><strong>27:11:2002</strong></div>
+                <div class="dossier-item"><span>Nationality</span><strong>Indian</strong></div>
+                <div class="dossier-item"><span>Gender</span><strong>Male</strong></div>
+                <div class="dossier-item"><span>Religion</span><strong>Hindu</strong></div>
+                <div class="dossier-item"><span>Marital Status</span><strong>Single</strong></div>
+                <div class="dossier-item"><span>License</span><strong>2 Wheeler</strong></div>
+                <div class="dossier-item"><span>Languages Known</span><strong>English, Malayalam, Tamil</strong></div>
+                <div class="dossier-item"><span>Hobbies</span><strong>Drawing</strong></div>
+                <div class="dossier-item"><span>Address</span><strong>Olassery, Kodumbu, 678551</strong></div>
+                <div class="dossier-item"><span>Place</span><strong>Palakkad, Kerala</strong></div>
+                <div class="dossier-item"><span>Email</span><strong>sarathmct15@gmail.com</strong></div>
+              </div>
+
+              <div class="dossier-declaration">
+                <p>
+                  <strong>Declaration:</strong> I hereby declare that the information provided
+                  above is true and correct to the best of my knowledge.
+                </p>
+                <button type="button" class="btn-dark btn-sm-dossier" id="dossierCvBtn">
+                  <span>Open Printable CV</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LET'S WORK TOGETHER / FOOTER (DARK) -->
+    <footer class="contact-footer section-dark" id="contact">
+      <div class="footer-glow-arc" aria-hidden="true"></div>
+
+      <div class="container footer-main">
+        <div class="footer-left reveal-item">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>LET'S WORK TOGETHER</span>
+          </div>
+          <h2 class="footer-headline">Have a Project in Mind ?</h2>
+          <p class="footer-sub">
+            Let's create something impactful — from graphic design, branding, and web interfaces
+            to motion graphics, video editing, and sound design.
+          </p>
+
+          <div class="footer-ctas">
+            <button type="button" class="btn-primary magnetic" id="openContactModal">
+              <span>Get in Touch</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="btn-email-copy magnetic" id="copyEmailBtn">
+              <span aria-hidden="true">✉</span>
+              <span>sarathmct15@gmail.com</span>
+              <small class="copy-hint" id="copyHint">Copy</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-right reveal-item" data-delay="140">
+          <span class="connect-label">Connect</span>
+          <div class="social-row">
+            <a
+              href="https://fox-r3fl1l.my.canva.site/creative-designer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="Creative Portfolio"
+              title="Portfolio: fox-r3fl1l.my.canva.site/creative-designer"
+            >
+              WEB
+            </a>
+            <a
+              href="mailto:sarathmct15@gmail.com"
+              class="social-circle"
+              aria-label="Send Email"
+              title="Email: sarathmct15@gmail.com"
+            >
+              ✉
+            </a>
+            <a
+              href="#process"
+              class="social-circle"
+              aria-label="Motion Showreel"
+              title="Watch Motion Showreel"
+            >
+              ▶
+            </a>
+            <button
+              type="button"
+              class="social-circle"
+              id="footerCvBtn"
+              aria-label="Open Full CV"
+              title="View Full CV"
+            >
+              CV
+            </button>
+          </div>
+          <p class="footer-address">
+            Olassery, Kodumbu, 678551<br />
+            Palakkad, Kerala, India
+          </p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <div class="footer-brand">
+          <span class="brand-monogram">SM</span>
+          <span class="brand-slash">/</span>
+          <span class="footer-role">Sarath.M &bull; Graphic Designer &amp; Motion Graphics Artist</span>
+        </div>
+
+        <div class="footer-copy">
+          <span>&copy; 2026 Sarath.M. All Rights Reserved.</span>
+          <a href="#home" class="back-top-btn" aria-label="Back to top">↑</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL: FULL CV VIEWER -->
+  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-dialog modal-cv">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close CV Modal">✕</button>
+      <div class="cv-sheet">
+        <div class="cv-sheet-header">
+          <div class="cv-identity">
+            <img src="assets/sarath-portrait.jpg" alt="Sarath.M" class="cv-avatar-img" />
+            <div>
+              <h2 id="cvModalTitle">SARATH.M</h2>
+              <p class="cv-role">Graphic Designer | Motion Graphics Artist</p>
+              <p class="cv-contact-line">
+                Olassery, Kodumbu, 678551 &bull;
+                <a href="mailto:sarathmct15@gmail.com">sarathmct15@gmail.com</a> &bull;
+                <a href="https://fox-r3fl1l.my.canva.site/creative-designer" target="_blank" rel="noopener noreferrer">
+                  fox-r3fl1l.my.canva.site/creative-designer
+                </a>
+              </p>
+            </div>
+          </div>
+          <button type="button" class="btn-primary btn-sm" id="printCvBtn">Print / Save PDF</button>
+        </div>
+
+        <div class="cv-section">
+          <h3>Profile Summary</h3>
+          <p>
+            Multiskilled Graphic Designer with strong creative visualization, motion graphics
+            expertise, and hands-on experience with Adobe Photoshop, Illustrator, InDesign,
+            After Effects, Premiere Pro, and Audition. Proficient in visual design, branding,
+            web design, sound editing, and digital content creation.
+          </p>
+        </div>
+
+        <div class="cv-two-col">
+          <div class="cv-section">
+            <h3>Core Technical Skills</h3>
+            <ul>
+              <li>Graphic Designing</li>
+              <li>Branding &amp; Advertising</li>
+              <li>Video Editing &amp; Motion Graphics</li>
+              <li>Sound Editing &amp; Sound Design</li>
+              <li>Illustrations &amp; Art Creation</li>
+              <li>Color Correction &amp; Multicamera Editing</li>
+              <li>HTML, CSS, JavaScript, jQuery, Bootstrap</li>
+              <li>Adobe Photoshop, Illustrator, InDesign</li>
+              <li>Adobe Premiere &amp; After Effects Expertise</li>
+              <li>Motion Graphics Animation for Video Production</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="cv-section">
+              <h3>Certifications</h3>
+              <ul>
+                <li>Diploma in Computer Application</li>
+                <li>Diploma in Indian and Foreign Accounting</li>
+                <li>Diploma in Media and Advertisement</li>
+                <li>Diploma in IT Technical Engineering</li>
+                <li>Diploma in Business Administration</li>
+              </ul>
+            </div>
+
+            <div class="cv-section">
+              <h3>Education</h3>
+              <p>Vocational Higher Secondary Education (Commerce) — Kerala State Board</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h3>Personal Details</h3>
+          <div class="cv-personal-grid">
+            <div><strong>Father's Name:</strong> Mohanan</div>
+            <div><strong>Date of Birth:</strong> 27:11:2002</div>
+            <div><strong>Nationality:</strong> Indian</div>
+            <div><strong>Gender:</strong> Male</div>
+            <div><strong>Religion:</strong> Hindu</div>
+            <div><strong>Marital Status:</strong> Single</div>
+            <div><strong>License:</strong> 2 Wheeler</div>
+            <div><strong>Languages Known:</strong> English, Malayalam, Tamil</div>
+            <div><strong>Hobbies:</strong> Drawing</div>
+            <div><strong>Place:</strong> Palakkad</div>
+          </div>
+        </div>
+
+        <div class="cv-section cv-declaration">
+          <h3>Declaration</h3>
+          <p>
+            I hereby declare that the information provided above is true and correct to the best
+            of my knowledge.
+          </p>
+          <div class="cv-signoff">
+            <span><strong>Place:</strong> Palakkad</span>
+            <span><strong>Date:</strong> —</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PROJECT / DISCIPLINE SHOWCASE -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-dialog modal-project">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close Project Modal">✕</button>
+      <div class="project-modal-body">
+        <div class="project-modal-img-wrap">
+          <img id="projectModalImg" src="" alt="" />
+          <video
+            id="projectModalVideo"
+            src="assets/motion-reel.mp4"
+            controls
+            loop
+            playsinline
+            preload="metadata"
+            hidden
+          ></video>
+        </div>
+        <div class="project-modal-info">
+          <span class="eyebrow-tag" id="projectModalCat">CATEGORY</span>
+          <h2 id="projectModalTitle">Project Title</h2>
+          <div class="modal-poster-tabs" id="modalPosterTabs" hidden>
+            <button type="button" class="modal-poster-tab active" data-poster-id="calypso">
+              01 Calypso Branding (1:1)
+            </button>
+            <button type="button" class="modal-poster-tab" data-poster-id="hearkerala">
+              02 Hear Kerala Campaign
+            </button>
+          </div>
+          <p id="projectModalDesc">Description</p>
+          <div class="project-modal-tools" id="projectModalTools"></div>
+          <div class="project-modal-actions">
+            <a
+              href="https://fox-r3fl1l.my.canva.site/creative-designer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <span>View Portfolio</span>
+              <span>↗</span>
+            </a>
+            <button type="button" class="btn-outline-dark" data-close-modal>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONTACT / QUICK INQUIRY -->
+  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-dialog modal-contact">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close Contact Modal">✕</button>
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>START A CONVERSATION</span>
+      </div>
+      <h2 id="contactModalTitle">Message Sarath.M <span class="accent-slash">/</span></h2>
+      <p class="contact-modal-sub">
+        Send a project brief directly via email or copy <strong>sarathmct15@gmail.com</strong>.
+      </p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" id="senderName" placeholder="e.g. Creative Director" required />
+        </label>
+        <label>
+          <span>Service Needed</span>
+          <select id="serviceSelect">
+            <option value="Motion Graphics & Video Production">Motion Graphics &amp; Video Production</option>
+            <option value="Graphic Design & Branding">Graphic Design &amp; Branding</option>
+            <option value="Video Editing & Color Grading">Video Editing &amp; Color Grading</option>
+            <option value="Sound Editing & Sound Design">Sound Editing &amp; Sound Design</option>
+            <option value="Web Design (HTML/CSS/JS/Bootstrap)">Web Design (HTML/CSS/JS/Bootstrap)</option>
+          </select>
+        </label>
+        <label>
+          <span>Project Brief</span>
+          <textarea id="projectBrief" rows="4" placeholder="Tell me about your timeline, goals, and deliverables..." required></textarea>
+        </label>
+        <button type="submit" class="btn-primary">
+          <span>Compose Email</span>
+          <span>↗</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
